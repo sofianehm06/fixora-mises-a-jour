@@ -21,6 +21,12 @@ redémarrer pour l'installer. Ses données et son activation sont conservées.
 - Les releases sont créées automatiquement par `npm run release` depuis le dépôt du logiciel
   (voir son README, section « Publier une mise à jour »). Ne pas les modifier à la main.
 
+## Vidéos de présentation
+
+Dans le dossier [`videos/`](videos) (textes en darija) :
+- [Fixora-presentation.mp4](https://github.com/sofianehm06/fixora-mises-a-jour/raw/main/videos/Fixora-presentation.mp4) : horizontale 16:9, Full HD — Facebook, YouTube
+- [Fixora-presentation-vertical.mp4](https://github.com/sofianehm06/fixora-mises-a-jour/raw/main/videos/Fixora-presentation-vertical.mp4) : verticale 9:16 — statut WhatsApp, TikTok, Instagram Reels
+
 ## Télécharger Fixora
 
 La dernière version se trouve dans l'onglet **Releases** de ce dépôt.
